@@ -279,7 +279,7 @@ export const ControlPanel: React.FC<ControlPanelProps> = ({
                   {goalFound
                     ? 'Secret Tunnel Discovered! Move onto this hex to descend to Level 2.'
                     : goalClue
-                    ? `Entrance lies: ${goalClue}`
+                    ? `Entrance lies in highlighted hexes`
                     : 'Search ancient ruins and watchtowers to discover the entrance.'}
                 </span>
               </div>
